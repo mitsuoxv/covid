@@ -2,7 +2,7 @@
 Mitsuo Shiota
 2023-05-20
 
-Updated: 2026-11-27
+Updated: 2026-12-05
 
 ## Covid-19 was reclassified as tier 5 on May 8, 2023 in Japan
 
